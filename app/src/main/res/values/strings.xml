@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Janken</string>
+    <string name="tv_title">　最初はグー</string>
+    <string name="bt_guu">グー</string>
+    <string name="bt_choki">チョキ</string>
+    <string name="bt_paa">パー</string>
+    <string name="bt_clear">もう1度</string>
+</resources>
