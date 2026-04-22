@@ -32,8 +32,8 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-        tvTitle   = findViewById(R.id.textView);
-        tvResult  = findViewById(R.id.tvResult);
+        tvTitle = findViewById(R.id.textView);
+        tvResult = findViewById(R.id.tvResult);
         imageView = findViewById(R.id.imageView);
 
         btGuu = findViewById(R.id.btGuu);
@@ -51,8 +51,8 @@ public class MainActivity extends AppCompatActivity {
     private void resetGame() {
         tvTitle.setText("最初はグー！");
         tvResult.setText("");
-        imageView.setImageResource(R.drawable.guu); // グーに戻す
-        btGuu.setEnabled(true);   // ✅ ボタンを再び有効化
+        imageView.setImageResource(R.drawable.guu);
+        btGuu.setEnabled(true);
         btChoki.setEnabled(true);
         btPaa.setEnabled(true);
     }
@@ -68,18 +68,18 @@ public class MainActivity extends AppCompatActivity {
 
             int randNum = rand.nextInt(3);
             tvTitle = findViewById(R.id.textView);
-            // ① まず「ジャン！」
+
             tvTitle.setText("ジャン！");
             btGuu.setEnabled(false);
             btChoki.setEnabled(false);
             btPaa.setEnabled(false);
 
-            // ② 0.7秒後に「ジャン！ケン！」
+
             new Handler(Looper.getMainLooper()).postDelayed(() -> {
                 tvTitle.setText("ジャン！ケン！");
             }, 700);
 
-            // ③ 1.4秒後に「ジャン！ケン！ポン！」＋画像と結果を表示
+
             new Handler(Looper.getMainLooper()).postDelayed(() -> {
                 tvTitle.setText("ジャン！ケン！ポン！");
                 ImageView imageView = findViewById(R.id.imageView);
@@ -134,7 +134,7 @@ public class MainActivity extends AppCompatActivity {
                             break;
                     }
                 }
-            },1400);
+            }, 1400);
             new Handler(Looper.getMainLooper()).postDelayed(() -> {
                 resetGame();
             }, 3400);
